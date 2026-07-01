@@ -1,0 +1,8 @@
+*
+!fastfetch/
+!fastfetch/**
+!kitty/
+!kitty/**
+!hypr/
+!hypr/**
+!.gitignore
